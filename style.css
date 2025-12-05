@@ -1,0 +1,102 @@
+.btn {
+  color: rgb(73, 70, 70);
+  background-color: rgb(255, 0, 0);
+  width: 100px;
+  height: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  border: 0;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+ul {
+  list-style: none;
+}
+.header__menu {
+  display: flex;
+  justify-content: space-evenly;
+}
+/*p {
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}*/
+
+a {
+  width: 10%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+} /*
+.button {
+  display: flex;
+  justify-content: center;
+  height: 50vh;
+  align-items: center;
+}
+.button > button {
+  margin-right: 460px;
+  margin-top: 100px;
+}
+.div {
+  display: flex;
+  justify-content: center;
+  height: 30vh;
+  align-items: center;
+  flex-direction: column;
+}
+
+.text{
+    margin-right:100px ;
+}*/
+
+.form {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  width: 40%;
+  height: 60vh;
+}
+
+.inputs {
+  display: flex;
+  justify-content: space-between;
+  height: 30%;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-evenly;
+  height: 30%;
+}
+
+#cubes,
+#address {
+  height: 30%;
+}
+.burger-menu {
+  background-color: black;
+  width: 50px;
+  height: 50px;
+}
+.active {
+  flex-direction: column;
+}
+nav {
+  display: flex;
+  transition: 1s;
+}
